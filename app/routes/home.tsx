@@ -1,13 +1,14 @@
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import ChatPage from "./chat";
 
-export function meta({}: Route.MetaArgs) {
+export function meta({ }: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "AI Chatbot - LMStudio & Anthropic" },
+    { name: "description", content: "AI Chatbot powered by LMStudio and Anthropic Claude" },
   ];
 }
 
 export default function Home() {
-  return <Welcome />;
+  return <ChatPage />;
 }
+
